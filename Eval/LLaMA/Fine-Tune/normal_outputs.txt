@@ -1,0 +1,7 @@
+eval_loss: 0.5293001532554626
+eval_f1_macro: 0.8333333333333334
+eval_f1_hate: 0.8333333333333334
+eval_runtime: 39.189
+eval_samples_per_second: 1.531
+eval_steps_per_second: 0.383
+epoch: 3.0

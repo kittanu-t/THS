@@ -1,0 +1,4 @@
+Model: meta-llama/Llama-3.2-3B-Instruct
+Pair-based: True
+F1-macro: 1.0000
+F1-hate: 1.0000
